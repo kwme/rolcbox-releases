@@ -8,7 +8,6 @@
 |---|---|
 | Windows 64-bit | [ROLCBox-0.2.6-win-x64-setup.exe](https://github.com/kwme/rolcbox-releases/releases/download/v0.2.6/ROLCBox-0.2.6-win-x64-setup.exe) |
 | Mac ชิป Apple Silicon (M1 ขึ้นไป) | [ROLCBox-0.2.6-mac-arm64.dmg](https://github.com/kwme/rolcbox-releases/releases/download/v0.2.6/ROLCBox-0.2.6-mac-arm64.dmg) |
-| Mac ชิป Intel | [ROLCBox-0.2.6-mac-x64.dmg](https://github.com/kwme/rolcbox-releases/releases/download/v0.2.6/ROLCBox-0.2.6-mac-x64.dmg) |
 
 ## ติดตั้ง
 
