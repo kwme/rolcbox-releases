@@ -2,12 +2,12 @@
 
 หน้าดาวน์โหลดและที่เช็คอัปเดตของโปรแกรม ROLCBox ต้องมีคีย์จากผู้ดูแลจึงจะใช้งานได้
 
-## ดาวน์โหลดรุ่นล่าสุด (0.3.5)
+## ดาวน์โหลดรุ่นล่าสุด (0.3.6)
 
 | ระบบ | ไฟล์ |
 |---|---|
-| Windows 64-bit | [ROLCBox-0.3.5-win-x64-setup.exe](https://github.com/kwme/rolcbox-releases/releases/download/v0.3.5/ROLCBox-0.3.5-win-x64-setup.exe) |
-| Mac ชิป Apple Silicon (M1 ขึ้นไป) | [ROLCBox-0.3.5-mac-arm64.dmg](https://github.com/kwme/rolcbox-releases/releases/download/v0.3.5/ROLCBox-0.3.5-mac-arm64.dmg) |
+| Windows 64-bit | [ROLCBox-0.3.6-win-x64-setup.exe](https://github.com/kwme/rolcbox-releases/releases/download/v0.3.6/ROLCBox-0.3.6-win-x64-setup.exe) |
+| Mac ชิป Apple Silicon (M1 ขึ้นไป) | [ROLCBox-0.3.6-mac-arm64.dmg](https://github.com/kwme/rolcbox-releases/releases/download/v0.3.6/ROLCBox-0.3.6-mac-arm64.dmg) |
 
 ## ติดตั้ง
 
